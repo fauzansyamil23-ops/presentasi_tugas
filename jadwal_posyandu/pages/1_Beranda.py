@@ -1,7 +1,7 @@
 import streamlit as st
 
-st.set_page_config(page_title="Beranda", page_icon="🏠", layout="wide")
-st.title("🏠 Beranda")
+st.set_page_config(page_title="Beranda", layout="wide")
+st.title("Beranda")
 st.write("Selamat datang di aplikasi Jadwal & Piket Ronda / Keamanan Lingkungan.")
 
 a, b, c = st.columns(3)
