@@ -13,7 +13,7 @@ with st.form("form_jadwal"):
         "20.00 - 22.00", "22.00 - 00.00",
         "00.00 - 02.00", "02.00 - 04.00"
     ])
-    petugas = st.multiselect("Pilih petugas", nama_warga)
+    petugas = st.multiselect("Pilih petugas", nama_warga, accept_new_options=True)
     catatan = st.text_input("Catatan (opsional)")
     simpan = st.form_submit_button("Simpan Jadwal")
 
