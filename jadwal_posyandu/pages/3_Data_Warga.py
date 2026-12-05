@@ -1,8 +1,8 @@
 import streamlit as st
 from modules import tambah_warga
 
-st.set_page_config(page_title="Data Warga", page_icon="👥", layout="wide")
-st.title("👥 Data Warga")
+st.set_page_config(page_title="Data Warga", layout="wide")
+st.title("Data Warga")
 st.write("Tambahkan dan lihat warga yang dapat mengikuti kegiatan ronda.")
 
 with st.form("form_warga"):
