@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.set_page_config(page_title="Jadwal & Piket Ronda", page_icon="🛡️", layout="wide")
+st.set_page_config(page_title="Jadwal & Piket Ronda", layout="wide")
 
 # Variabel untuk menyimpan data selama aplikasi berjalan
 if "warga" not in st.session_state:
@@ -14,7 +14,7 @@ if "jadwal" not in st.session_state:
 if "laporan" not in st.session_state:
     st.session_state.laporan = []
 
-st.title("🛡️ JADWAL & PIKET RONDA")
+st.title("JADWAL & PIKET RONDA")
 st.subheader("Sistem Informasi Keamanan Lingkungan")
 st.write("Aplikasi untuk mengelola data warga, jadwal ronda, dan laporan keamanan.")
 
