@@ -2,8 +2,8 @@ import streamlit as st
 from datetime import date
 from modules import tambah_laporan
 
-st.set_page_config(page_title="Laporan Keamanan", page_icon="📝", layout="wide")
-st.title("📝 Laporan Keamanan Lingkungan")
+st.set_page_config(page_title="Laporan Keamanan", layout="wide")
+st.title("Laporan Keamanan Lingkungan")
 st.write("Catat kondisi atau kejadian yang perlu diketahui warga.")
 
 with st.form("form_laporan"):
@@ -28,15 +28,7 @@ if len(st.session_state.laporan) == 0:
     st.info("Belum ada laporan keamanan.")
 else:
     for nomor, item in enumerate(st.session_state.laporan, start=1):
-        if item["kategori"] == "Lingkungan aman":
-            ikon = "✅"
-        elif item["kategori"] == "Lampu jalan mati":
-            ikon = "💡"
-        elif item["kategori"] == "Kerusakan fasilitas":
-            ikon = "🛠️"
-        else:
-            ikon = "⚠️"
-        st.write(f"**{nomor}. {ikon} {item['kategori']}**")
+        st.write(f"**{nomor}. {item['kategori']}**")
         st.write("Tanggal: " + item["tanggal"])
         st.write("Lokasi: " + item["lokasi"])
         st.write(item["keterangan"])
