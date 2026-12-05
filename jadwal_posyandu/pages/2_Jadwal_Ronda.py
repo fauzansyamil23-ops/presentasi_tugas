@@ -2,8 +2,8 @@ import streamlit as st
 from datetime import date
 from modules import tambah_jadwal, ambil_nama_warga, cek_status_jadwal
 
-st.set_page_config(page_title="Jadwal Ronda", page_icon="📅", layout="wide")
-st.title("📅 Jadwal Piket Ronda")
+st.set_page_config(page_title="Jadwal Ronda", layout="wide")
+st.title("Jadwal Piket Ronda")
 st.write("Tentukan tanggal, waktu, dan petugas ronda.")
 
 nama_warga = ambil_nama_warga(st.session_state.warga)
